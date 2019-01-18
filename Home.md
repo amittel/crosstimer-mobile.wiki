@@ -1,4 +1,4 @@
 # Contents
 
 ## Installation
-* [iOS](Install on iOS)
+* [iOS](install-on-iOS)
